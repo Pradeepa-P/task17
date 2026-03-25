@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>JAVASCRIPT</title>
+    </head>
+    <body>
+        <h2>JAVASCRIPT FUNCTIONS</h2>
+
+        <script>
+
+            //map function 
+
+            const numbers =[1,4,5,8,22,25];
+            const doubled=numbers.map(function(nums){
+                return nums*2;
+            });
+            console.log("Doubled  numbers using map fun():" + doubled);
+            
+            //filter function
+            const even=numbers.filter(function(nums){
+                return nums%2===0;
+            });
+            console.log("Getting even  umber using filter():" + even);
+
+            //reduce function
+            const sums=numbers.reduce(function(accumulator,current){
+                return accumulator+current;
+            }
+            ,0);
+            console.log("For reduce function :" + sums);
+
+            //first  value greater than 10
+            const greater=numbers.find(function(nums){
+                return nums>10;
+            });
+            console.log("First value greater:"+ greater);
+
+            //check specific value using includes function
+            const checkvalue=numbers.includes(25);
+                console.log("Check the value():" + checkvalue);
+            
+
+        </script>
+    </body>
+</html>
